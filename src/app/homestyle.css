@@ -1,0 +1,63 @@
+.page1 {
+    /* background-image: url("https://img.freepik.com/free-vector/paper-style-wavy-background_23-2149113696.jpg?semt=ais_hybrid&w=740&q=80");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-color: black;
+    background-attachment: fixed; */
+    background: radial-gradient(circle at 50% 50%, #2a0147, #0a0017);
+    background-size: cover;
+    /* color: white; */
+}
+
+.circle {
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle at 30% 30%, #ffcf66, #ff5db1, #b44cff);
+    border-radius: 50%;
+}
+
+.wave {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 550px;
+    height: 250px;
+    transform: translate(-50%, -50%);
+    background: linear-gradient(90deg, rgba(255, 0, 150, 0.4), rgba(90, 0, 255, 0.4));
+    border-radius: 50%;
+    filter: blur(50px);
+}
+
+.dot{
+    position: relative;
+    top: 240;
+    left: -70;
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(90deg, rgba(255, 0, 150, 0.4), rgba(13, 10, 18, 0.4));
+    border-radius: 50%;
+    box-shadow: 0 0 70 white;
+}
+
+
+.btn-div{
+    position: relative;
+    margin: 340px;
+    margin-bottom: 300px;
+    width: 300px;
+    height: 100px;
+}
+
+.btn{
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    color: black;
+    background: #ffffff;
+    padding: 20px 70px;
+    border-radius: 50px;
+    font-size: 30px;
+}

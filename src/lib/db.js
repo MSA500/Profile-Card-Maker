@@ -1,0 +1,1 @@
+export const connectToDB = process.env.DB_URL

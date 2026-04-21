@@ -1,0 +1,15 @@
+.square{
+    width: 400px;
+    height: 400px;
+    background: #ba3d3d;
+    position: absolute;
+    z-index: -20;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 20px;
+}
+
+.door{
+    box-shadow: -10 -2 10 white;
+}
